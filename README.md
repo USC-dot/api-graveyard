@@ -1,6 +1,4 @@
-<<<<<<< HEAD
-![Dashboard](screenshot.png<img width="1917" height="1082" alt="Screenshot 2026-04-25 235501" src="https://github.com/user-attachments/assets/2c8739f7-6baf-4523-aa6d-7b1e9bb86c5b" />
-=======
+
 # 🪦 API Graveyard Mapper
 
 > Automatically detect dead, zombie, and unused API endpoints in your Python codebase — and calculate how much they're costing you every month.
